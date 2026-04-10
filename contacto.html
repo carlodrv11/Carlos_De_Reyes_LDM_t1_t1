@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberseguridad/Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="informacion.html">Sobre nosotros</a>
+    </nav>
+</head>
+<body>
+
+   <main>
+    <h1 class="subparrafo">¿Crees que tu empresa está en peligro o quieres mejorar tu seguridad?</h1>
+    <h2 class="subparrafo">No te preocupes, ¡Estamos aquí para ayudarte!</h2>
+    <p class="linea"> Rellena el siguiente formulario y un analista se pondrá en contacto contigo en menos de 24 horas.</p>
+
+    <div class="contenedor-contacto">
+        
+        <div class="mitad-formulario">
+            <details>
+                <summary class="formulario">Rellenar formulario</summary>
+        <div class="formulario-container">
+                    
+            <form action="#">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="telefono">Número de teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required><br><br>
+
+                <label for="mensaje">Describe tu problema:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea><br><br>
+
+                <input type="submit" value="Enviar">
+            </form> 
+    </div>  
+        </details>
+    </div>
+        <img src="contacto.jpg" alt="Formulario de contacto" class="contacto-img">
+
+    <details>
+    <summary class="formulario">O también puedes contáctarnos directamente por teléfono o correo electrónico</summary>
+    <p id="telefono">Teléfono:+34 912 345 678</p>
+    <p class="linea">Correo electrónico: contacto@cxbersg.com</p>
+    </details>
+    
+</main>
+
+
+</body>
+</html>
